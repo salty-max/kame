@@ -6,14 +6,15 @@
 - [x] Handle EOF (Ctrl+D) to exit gracefully
 
 ## Phase 2: Command Parsing
-- [ ] Write failing test for `parse_input` (splitting by whitespace)
-- [ ] Implement `parse_input` to pass the test
-- [ ] Handle extra whitespace (e.g., `ls   -la`)
+- [x] Write failing test for `parse_input` (splitting by whitespace)
+- [x] Implement `parse_input` to pass the test
+- [x] Handle extra whitespace (handled by split_ascii_whitespace)
 
 ## Phase 3: Execution
-- [ ] Write failing test for executing a simple command (e.g., `echo`)
-- [ ] Implement `execute_command` using `std::process::Command`
-- [ ] Handle "command not found" errors gracefully
+- [x] Write failing test for executing a simple command (e.g., `echo`)
+- [x] Implement `execute_command` using `std::process::Command`
+- [x] Fix Zombie Process Bug (Wait for child)
+- [x] Handle "command not found" errors gracefully (don't panic)
 
 ## Phase 4: Built-ins
 - [ ] Implement `exit` command
